@@ -1,0 +1,46 @@
+export const CHART_COLORS = [
+  '#dc2626',
+  '#ea580c',
+  '#f59e0b',
+  '#2563eb',
+  '#0891b2',
+  '#7c3aed',
+  '#db2777',
+  '#059669',
+];
+
+export const STATUS_COLORS: Record<string, string> = {
+  pending: '#f59e0b',
+  approved: '#059669',
+  'in-progress': '#2563eb',
+  completed: '#10b981',
+  rejected: '#ef4444',
+  distributed: '#059669',
+  scheduled: '#0891b2',
+  cancelled: '#94a3b8',
+  active: '#dc2626',
+  contained: '#f59e0b',
+  resolved: '#059669',
+  reported: '#64748b',
+  received: '#059669',
+  allocated: '#2563eb',
+  eligible: '#059669',
+  ineligible: '#ef4444',
+  open: '#059669',
+  full: '#dc2626',
+  closed: '#64748b',
+  deployed: '#dc2626',
+  available: '#059669',
+  standby: '#f59e0b',
+  planning: '#64748b',
+  emergency: '#dc2626',
+  warning: '#f59e0b',
+  info: '#2563eb',
+};
+
+export const SEVERITY_COLORS: Record<string, string> = {
+  low: '#94a3b8',
+  medium: '#f59e0b',
+  high: '#ea580c',
+  critical: '#dc2626',
+};
